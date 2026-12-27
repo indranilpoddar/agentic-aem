@@ -32,6 +32,12 @@ View the live demo at [https://www.wknd.site/](https://www.wknd.site/)
 
 A corresponding [tutorial is available](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-wknd-tutorial-develop/overview.html) where you can learn how to implement a website using the latest standards and technologies in AEM Sites.
 
+## Adobe Agentic Skills
+
+This repository includes Adobe agentic skills in [`.agents/skills/`](.agents/skills/). Each skill lives in its own directory and is documented in its `SKILL.md` file. The collection includes skills for AEM development and operations, content authoring and migration, App Builder, Commerce, Workfront, and Adobe Analytics.
+
+Browse the [available skills](.agents/skills/) and open a skill's `SKILL.md` for its purpose and usage instructions. Examples include [`aem-cli`](.agents/skills/aem-cli/SKILL.md), [`create-component`](.agents/skills/create-component/SKILL.md), and [`aem-rde`](.agents/skills/aem-rde/SKILL.md). The skills are sourced from [Adobe's skills repository](https://github.com/adobe/skills).
+
 ## How to use/install
 
 ### AEM as a Cloud Service
